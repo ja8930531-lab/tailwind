@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webdesignblog</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <navbar class="bg-white shadow fixed py-8 w-full top-0 left-0">
+        <nav class="w-[1080px] mx-auto px-6">
+
+            <ul class="flex items-center space-x-8">
+               <li class="flex items-center">
+                    <img src="https://www.webdesignblog.org/wp-content/uploads/2020/07/webdesignblog-logo.png" alt="Logo" class="h-8">
+                    <a href="#" class="font-bold text-[#00000099] text-lg hover:text-red-500 transition-all duration-300 hover:underline decoration-gray-900 decoration-3">
+                        Home
+                    </a>
+               </li>
+
+               <!--First Dropdown -->
+               <li class="relative group">
+                    <a href="#" class="font-bold flex items-center gap-1 text-[#00000099] text-lg hover:text-red-500 transition-all duration-300">
+                        Web Design
+                        <svg class="w-4 h-4 transition-transform" fill="none" stroke="current-Color" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </a>
+                <!-- Dropdown Menu -->
+                <ul class="absolute left-0 mt-3 w-60 bg-white rounded-lg shadow-lg z-50 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 rounded-t-lg transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Code Snippets</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Html5</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">jQuery</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Inspiration</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 rounded-b-lg transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">CSS</span></a></li>
+                </ul>
+                </li> 
+
+                <!-- Second Dropdown -->
+                 <li class="relative group">
+                    <a href="#" class="font-bold flex items-center gap-1 text-[#00000099] text-lg hover:text-red-500 transition-all duration-300">
+                        WordPress
+                        <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </a>
+                <!-- Dropdown Menu -->
+                <ul class="absolute left-0 mt-3 w-60 bg-white rounded-lg shadow-lg z-50 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 rounded-t-lg transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Code Snippets</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Themes</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Plugin</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300 rounded-b-lg"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Hostings</span></a></li>
+                </ul>
+                </li> 
+
+                <!-- Third Dropdown -->
+                <li class="relative group">
+                    <a href="#" class="font-bold flex items-center gap-1 text-[#00000099] text-lg hover:text-red-500 transition-all duration-300">
+                         Resources
+                        <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </a>
+                <!-- Dropdown Menu -->
+                <ul class="absolute left-0 mt-3 w-60 bg-white rounded-lg shadow-lg z-50 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 rounded-t-lg transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Photoshop Files</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Icons</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Templates</span></a></li>
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">UI Kits</span></a></li>
+                </ul>
+                </li> 
+                 
+                <!-- Fourth Dropdown -->
+                <li class="relative group">
+                    <a href="#" class="font-bold flex items-center gap-1 text-[#00000099] text-lg hover:text-red-500 transition-all duration-300">
+                        Submit a Link
+                        <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </a>
+                <!-- Dropdown Menu -->
+                <ul class="absolute left-0 mt-3 w-60 bg-white rounded-lg shadow-lg z-50 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300">
+                    <li><a href="#" class="font-semibold text-[#00000099] text-base block px-4 py-2 hover:text-white hover:bg-red-500 rounded-t-lg rounded-b-lg transition-colors duration-300"><span class="inline-block transition-transform duration-300 ease-in-out hover:translate-x-2">Code Snippets</span></a></li>
+                </ul>
+                </li> 
+                
+                <li><a href="#" class="font-bold text-[#00000099] text-lg hover:text-red-500 transition-all duration-300 hover:underline decoration-gray-900 decoration-3">Deals</a></li>
+                <li><a href="#" class="font-bold text-[#00000099] text-lg hover:text-red-500 transition-all duration-300 hover:underline decoration-gray-900 decoration-3">Contact Us</a></li>
+            </ul>
+        </nav>
+    </navbar>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex">
+
+    <!-- Hero -->
+        <div class="w-[1000px] mx-auto p-8 pt-40 px-6">
+            <div class="flex-1 ml-28">
+
+                <!-- Headers -->
+                <div>
+                    <h3 class="text-3xl text-gray-800">25 Professional Prestashop Themes For Any Purpose</h3> 
+                    <p class="text-gray-500 pt-2 text-sm">by jamesgeorge | Nov 14, 2014 | Web Design, Web Development</p>
+                </div>
+
+                <!--Sub Headers  -->
+                <div class="pt-12">
+                    <h3 class="text-3xl text-gray-700">Prestashop Themes</h3>
+                    <p class="text-sm text-gray-500 pt-2 ">Building an online store is tough. A lot goes into it. You have to take so many different things into account. You have to keep track of inventory. You also have to keep track of shipping rates if you sell digital goods. If you run a sale, you have to keep track of discount codes and more. Anything that you can use to help you manage all of this is to your advantage. Prestashop is a great platform for this. Before we talk about Prestashop themes, let’s look at the platform.</p>
+                    <p class="text-sm text-gray-500 pt-2">Prestashop itself is a free platform. There are a lot of features packed into the Prestashop platform. PrestaShop comes complete with over 310 features. All of these features are meant to assist you in driving sales to your site. There are tools and features available to help you with ever aspect of the selling process. Here are just a few things you’ll be able to do.</p>
+                    <ul class="list-disc mt-2 text-sm text-gray-500 ml-4 space-x-8">
+                        <li>You can handle catalog management.</li>
+                        <li>You’ll be able to streamline the checkout process.</li>
+                        <li>Customers can create an account, which is great for repeat customers.</li>
+                        <li>You can generate all sorts of reports. Prestashop has built-in analytics of your site.</li>
+                        <li>Prestashop handles shipping with ease.</li>
+                        <li>Prestashop handles many different payment methods.</li>
+                        <li>Prestashop takes measures to be a secure eCommerce platform.</li>
+                        <li>It’s great for SEO of each product page.</li>
+                        <li>It also helps you with your marketing efforts.</li>
+                        <li>Prestashop helps you calculate taxes if needed.</li>
+                    </ul>
+                    <p class="text-sm text-gray-500 pt-5">With all of this being said, you have a great platform for making sales. The only thing is, you will want a professional looking website in order to build trust and drive sales. That’s where this list of incredible premium Prestashop Themes comes in. Each one of these Prestashop themes are built with quality in mind. Combined with all of the built in tools to help you sell products online, these premium Prestashop themes will add that extra polish you need. That can mean the difference between a one hundred thousand dollar year in sales and a five hundred thousand dollar year in sales.</p>
+                </div>
+
+                <!-- fisrt card -->
+                <div class="mb-2">
+                    <p class="text-sm text-gray-500 pt-5">Let’s take a look at this collection of 25 premium Prestshop themes. They are available for just about any type of online store you can imagine.</p>
+                    <h3 class="text-3xl text-gray-800">Quality Tools PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/47799-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">This is a great site for selling all types of tools. Anyone from do it yourself home improvement buffs to professional carpenters will love this site.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                    
+                </div>
+
+                <!-- second card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Drugstore PrestaShop Template</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/45427-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">If you’re into pharmaceuticals, this  is one of those friendly Prestashop themes that can build trust. It is friendly and inviting, while looking professional.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!--third card  -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Organic Cosmetics Store PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/46627-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Selling cosmetics can be a great way to make money online. Add in the idea of those cosmetics being organic, and you could have quite a niche market.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!--fourth card  -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Linen Store PrestaShop Website</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/45748-prestashop-b.jpg"/>
+                    <p class="text-sm text-gray-500 py-4">If you want to sell home goods, this is one of the best Prestashop themes I’ve seen. it is professional, elegant and shows off your products in a great way.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!--fifth card  -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Speed PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/46847-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">If you’re a gear head, and you want to sell to other car enthusiasts, this Prestashop theme is great for the auto industry.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- seventh card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Clothes Store PrestaShop Template</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/46524-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Appeal to any niche market in a way that is classy and sophisticated. This theme will help you sell any type of clothing you can imagine.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!--eighth card  -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Jewelry Store PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/45945-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">With a touch of class, this jewelry store Prestashop theme will make it easy to sell your jewelry, driving online sales. Having your featured products up front will make it easy to get them sold in a hurry.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- ninth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Decor Store PrestaShop Website</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/46010-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Selling home decor is a huge industry. Prestashop themes like the one shown above make your products take center stage. I love the color combination in this one.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- tenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Medical Equipment PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/41795-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Medical equipment is a great business. Everyone needs medical equipment. That need will never go away. Sell medical equipment easily with this well structured Prestashop theme.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- eleventh card-->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Food PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/47837-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Selling food or catering services online is all about the photography. The better your food looks, the more sales you’ll make.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- twelvth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Knives Store PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/46012-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Speaking of food, professional cutlery is a big business. This cutlery based Prestashop theme will enable you to sell blades of all kinds.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- thirdteenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Alcoholic Beverage Store PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50670-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Taking your liquor store online can increase sales tremendously. Prestashop themes like this one help you to keep your inventory organized.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- fourteenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Biker Club PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50747-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Moterbike equipment is important for safety. Providing this equipment for motorcycle enthusiasts is a breeze with this Prestashop theme.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- fifteenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Housewares PrestaShop Template</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/52018-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Housewares is a big business. People always want them best for their home. Use this Prestashop theme to sell home goods to this huge audience.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- sixth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Health PrestaShop Site</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50725-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">The health business is a multi billion dollar industry. Tap into this sea of wealth with your own Prestashop based store for health products.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- seventeenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Package Store PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50721-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">If you deal with packing and shipping, this Prestashop theme is a must for promoting your services and supplies.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- eighteenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Motor Parts PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50616-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">This is a motor parts Prestashop theme with a great carbon fiber texture. It looks great, while making products easy to find.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- ninteenth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Cord Store PrestaShop Template</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50470-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">There are thousands of cords and rope products. Keep track of all of that inventory, making it look great with this Prestashop theme.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- twentieth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Electronic Cigarettes PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50128-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">This Prestashop theme will help you to break into this fairly new, but growing industry.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- twentyfisrt card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Coffee PrestaShop website</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/50110-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Coffee is a huge industry. Just think about the size of Starbucks. Sell your own coffee products with this great Prestashop theme.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a> 
+                </div>
+
+                <!-- twentysecond card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Gadget PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/49674-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Christmas is just around the corner, and everyone wants gadgets. Sell the latest gadgets with this elegant Prestashop theme.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a> 
+                </div>
+
+                <!-- twentythird card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Cards Store PrestaShop Template</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/49655-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Sell your own cards or sell cards from the biggest card companies.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- twentyfouth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Packing Services PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/49646-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">This is a another packaging Prestashop theme for selling and promoting your packing services.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>   
+                </div>
+
+                <!-- twentyfifth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">First Aid Store PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/49634-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Sell first aid supplies with this professional theme. Selling to a niche market can bring you big business.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- twentysixth card -->
+                <div>
+                    <h3 class="text-3xl text-gray-800 pb-1">Print Shop PrestaShop Theme</h3>
+                    <img src="https://webdesignblog.org/wp-content/uploads/2014/11/49589-prestashop-b.jpg">
+                    <p class="text-sm text-gray-500 py-4">Sell your printing services with this Prestashop theme. This store will keep all of your products and services organized.</p>
+                    <a href="Details | Demo" class="text-blue-400 font-bold text-sm">Details <span class="text-gray-600">|</span> Demo</a>
+                </div>
+
+                <!-- conclusion -->
+                <div>
+                    <p class="text-sm text-gray-500 py-6">Conclusion</p>
+                    <p class="text-sm text-gray-500 pb-17">Which one of these Prestashop themes is your favorite? I have 3. One is the home decor theme. The second one is the food theme. The last one is the tool Prestashop theme. These Prestashop themes are all fantastic. You’ll drive sales leveraging the Prestashop platform and any of these professionally built Prestashop themes.</p>
+                </div>
+            </div>
+
+        </div>
+
+    <!-- Side Bar -->
+        <aside class="w-95 bg-white p-8 shadow pt-40">
+            <h3 class="text-xl text-gray-700 pb-2">Categories</h3>
+            <select class="w-[200px] p-1 border border-gray-500 text-gray-700 text-sm">
+                <option>Select Category</option>
+                <option>Code Snippets</option>
+                <option>CSS</option>
+                <option>Freelancing</option>
+                <option>Graphic</option>
+                <option>Html5</option>
+                <option>Icons</option>
+                <option>Inspiration</option>
+                <option>jQuery</option>
+                <option>Logo Design</option>
+                <option>Photoshop</option>
+                <option>Photoshop Files</option>
+                <option>Plugins</option>
+                <option>Resources</option>
+                <option>SEO</option>
+                <option>Social Media</option>
+                <option>Templates</option>
+                <option>Themes</option>
+                <option>Tutorials</option>
+                <option>UI Kits</option>
+                <option>Web Design</option>
+                <option>Web Development</option>
+                <option>Web traffic</option>
+                <option>WooCommerce</option>
+                <option>Wordpress</option>
+            </select>
+        </aside>
+            
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-black w-full h-[3.5rem]">
+        <div class="flex justify-center">
+            <p class="text-[#666] p-5 text-sm">©2020 Web Design Blog | All Rights Reserved</p>
+        </div>    
+    </footer>
+
+</body>
+</html>
